@@ -122,7 +122,6 @@ fft_multiply(10**5000 - 1, 10**5000 - 1)       # exact, verified in tests
   inputs up to 100k digits, FFT-vs-naive convolution checks, and
   base-fallback tests.
 - `results/` — benchmark CSV, markdown table, and plot.
-  interview questions with model answers.
 
 ## Honest limitations
 
