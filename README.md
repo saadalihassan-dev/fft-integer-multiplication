@@ -26,7 +26,6 @@ multiply pointwise, inverse-transform, round to integers, propagate
 carries. The subtlety is the rounding — float64 FFT output is only
 approximately integral — so the code bounds the largest possible
 convolution coefficient and keeps it far below the float64 exactness
-ceiling (details in `LEARN.md` §4).
 
 ## Benchmark results
 
@@ -123,7 +122,6 @@ fft_multiply(10**5000 - 1, 10**5000 - 1)       # exact, verified in tests
   inputs up to 100k digits, FFT-vs-naive convolution checks, and
   base-fallback tests.
 - `results/` — benchmark CSV, markdown table, and plot.
-- `LEARN.md` — study walkthrough: the math, the code map, and
   interview questions with model answers.
 
 ## Honest limitations
